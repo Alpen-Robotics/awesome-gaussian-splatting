@@ -30,6 +30,7 @@ A curated list of open source projects, libraries, datasets and tools for **3D G
 - [📊 Datasets and Benchmarks](#datasets-and-benchmarks)
 - [📚 Surveys, Awesome Lists and Tutorials](#surveys-awesome-lists-and-tutorials)
 - [📱 Apps and Hosted Services](#apps-and-hosted-services)
+- [🧭 Related Alpen Lists](#related-alpen-lists)
 - [🤝 Contributing](#contributing)
 - [📜 License](#license)
 
@@ -743,6 +744,14 @@ Closed-source or hosted tools worth knowing about, listed for completeness. Free
 - **[KIRI Engine](https://www.kiriengine.app/)** - Photogrammetry and 3DGS capture app with Blender add-on (closed source app).
 - **[Marble](https://marble.worldlabs.ai/)** - World Labs' generative world model that outputs explorable 3D worlds (hosted).
 
+## Related Alpen Lists
+
+Sister lists maintained by Alpen Robotics.
+
+- **[Awesome Alpine Robotics](https://github.com/Alpen-Robotics/awesome-alpine-robotics)** - Alpen sister list: robotics in mountain and natural environments, from legged robots and drones to avalanche rescue, glacier monitoring and wildlife-friendly robotics.
+- **[Awesome Natural Terrain Traversability](https://github.com/Alpen-Robotics/awesome-natural-terrain-traversability)** - Alpen sister list: papers, datasets, benchmarks and tools for traversability in natural, off-road and alpine terrain.
+- **[Awesome Unitree AS2](https://github.com/Alpen-Robotics/awesome-unitree-as2)** - Alpen sister list: docs, SDKs, simulation, locomotion and field notes for the Unitree AS2 quadruped.
+
 ---
 
 ## Contributing
@@ -754,5 +763,5 @@ All suggestions must follow the [awesome manifesto](https://github.com/sindresor
 
 ## License
 
-[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](http://creativecommons.org/publicdomain/zero/1.0/)  
+[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)  
 Released under Creative Commons Zero.
